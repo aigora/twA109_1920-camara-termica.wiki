@@ -1,4 +1,4 @@
-# SENSOR DETEMPERATURA 
+# SENSOR DE TEMPERATURA 
 
 Los sensores de temperatura se utilizan para medir la temperatura del entorno. Los parámetros son: 
 * Sensibilidad:  cantidad mínima que el sensor será capaz de medir y por lo tanto, modificará la salida.
