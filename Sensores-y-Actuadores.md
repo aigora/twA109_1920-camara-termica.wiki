@@ -123,6 +123,7 @@ servo.write(posicion);
 else if(num == 2)
 {
 servo2.write(posicion);
+
 }
 }
 }
