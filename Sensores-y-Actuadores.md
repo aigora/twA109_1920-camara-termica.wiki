@@ -71,3 +71,12 @@ void loop() {
 
 
 # MOTOTORES
+
+ En nuestro caso utilizaremos dos servomotores genéricos, ya que un solo servomotor
+tiene un rango de movimiento de entre 0º a 180º y no podría dar una vuelta entera. Los
+servomotores constituyen un mejor desempeño y precisión frente a accionamientos
+mediante convertidores de frecuencia, ya que éstos no nos proporcionan control de
+posición y resultan poco efectivos en bajas velocidades. Los servos se admiten una
+tensión de alimentación entre 4,8V a 7,2V, siendo el valor más adecuado es 6V. Con
+tensiones inferiores el motor tiene menos fuerza y velocidad. Con tensiones superiores a
+6,5V los servos empiezan a oscilar demasiado, lo cual los hace poco útiles.
