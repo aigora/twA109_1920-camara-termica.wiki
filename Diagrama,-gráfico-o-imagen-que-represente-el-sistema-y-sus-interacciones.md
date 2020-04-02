@@ -1,1 +1,0 @@
-https://github.com/aigora/twA109_1920-camara-termica.git
