@@ -88,7 +88,5 @@ tensiones inferiores el motor tiene menos fuerza y velocidad. Con tensiones supe
 
 
 //Creamos los objetos servo
-
 Servo servo;
-
 Servo servo2;
