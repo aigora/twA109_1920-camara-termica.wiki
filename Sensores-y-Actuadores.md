@@ -85,4 +85,6 @@ tensiones inferiores el motor tiene menos fuerza y velocidad. Con tensiones supe
 ### Leer el motor en Arduino
 
 #include&lt;Servo.h&gt;
+
+
 //Creamos los objetos servo
