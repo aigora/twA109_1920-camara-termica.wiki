@@ -135,3 +135,38 @@ if(Serial.available() &gt;= 1)
 2- Calculamos su modulo por 10 (sera el numero del motor)
 
 3- Dividir el entero inicial por 10
+
+4- Lo que quede, sera la posicion del motor
+
+*/
+
+enviado = Serial.parseInt();
+
+num = enviado%10;
+
+enviado = enviado/10;
+
+posicion = enviado;
+
+
+//Hora de mover los servos!
+
+if(num == 1)
+
+{
+
+servo.write(posicion);
+
+}
+
+else if(num == 2)
+
+{
+
+servo2.write(posicion);
+
+}
+
+}
+
+}
