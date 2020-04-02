@@ -80,3 +80,6 @@ posición y resultan poco efectivos en bajas velocidades. Los servos se admiten 
 tensión de alimentación entre 4,8V a 7,2V, siendo el valor más adecuado es 6V. Con
 tensiones inferiores el motor tiene menos fuerza y velocidad. Con tensiones superiores a
 6,5V los servos empiezan a oscilar demasiado, lo cual los hace poco útiles.
+
+
+### Leer el motor en Arduino
