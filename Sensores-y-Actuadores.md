@@ -87,6 +87,51 @@ tensiones inferiores el motor tiene menos fuerza y velocidad. Con tensiones supe
 #include&lt;Servo.h&gt;
 
 
+
 //Creamos los objetos servo
+
 Servo servo;
+
 Servo servo2;
+
+
+int enviado; //Aqui enviamos el numero completo
+
+int num; //Numero del servo
+
+int posicion; //Posicion del servo
+
+
+void setup()
+
+{
+
+//Inicializamos los Servos
+
+servo.attach(9);
+
+servo2.attach(10);
+
+
+//Inicializamos la comunicacion por Serial
+
+Serial.begin(9600);
+
+}
+
+
+void loop()
+
+}
+
+if(Serial.available() &gt;= 1)
+
+{
+
+/*
+
+1- Leer un numero entero por serial
+
+2- Calculamos su modulo por 10 (sera el numero del motor)
+
+3- Dividir el entero inicial por 10
